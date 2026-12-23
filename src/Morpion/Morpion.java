@@ -1,11 +1,21 @@
 package Morpion;
-import model.Victor;
-import model.Jeu;
-import model.GameError;
+import model.*;
+
+import java.util.ArrayList;
 
 public class Morpion implements Jeu{
-    public void prochainJoueur(){
+    ArrayList<ArrayList<Cell>> board=new ArrayList<>();
+    Joueur joueurs=Joueur.JOUEUR1;
 
+    Morpion(){
+        board =  new ArrayList<ArrayList<Cell>>();
+        board.add(new ArrayList<>());
+        board.add(new ArrayList<>());
+        board.add(new ArrayList<>());
+    }
+
+    public void prochainJoueur(){
+        this.joueurs=joueurs.next();
     }
     public boolean parseAction(String action){
         return true;
@@ -26,6 +36,11 @@ public class Morpion implements Jeu{
         return "rien";
     }
     public GameError getError(){
+        return
+    }
 
+    @Override
+    public String toString() {
+        return super.toString();
     }
 }
