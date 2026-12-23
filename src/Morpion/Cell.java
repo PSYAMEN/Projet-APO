@@ -5,8 +5,16 @@ import model.Joueur;
 public class Cell{
     boolean pris=false;
     Joueur joueur;
-    Cell(boolean taken,Joueur player){
-        this.pris=taken;
-        this.joueur=player;
+    Cell(){
+    }
+    void setPlayer(Joueur j){
+        this.joueur=j;
+        pris=true;
+    }
+    Joueur getPlayer(){
+        return joueur;
+    }
+    boolean getStatus(){
+        return pris;
     }
 }
