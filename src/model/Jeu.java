@@ -1,3 +1,5 @@
+package model;
+
 public interface Jeu {
     Joueur joueurs=Joueur.JOUEUR1;
     GameError error=new DefaultError("Default Error",Language.ENGLISH);

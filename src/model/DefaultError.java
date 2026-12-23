@@ -1,3 +1,5 @@
+package model;
+
 public class DefaultError extends GameError{
     final int errorCode=0;
     DefaultError(String desc,Language l){

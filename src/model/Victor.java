@@ -1,3 +1,5 @@
+package model;
+
 public enum Victor {
     JOUEUR1,
     JOUEUR2,

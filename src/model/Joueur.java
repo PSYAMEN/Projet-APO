@@ -1,3 +1,5 @@
+package model;
+
 public enum Joueur {
     JOUEUR1,
     JOUEUR2;
