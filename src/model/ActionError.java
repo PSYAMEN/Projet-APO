@@ -2,7 +2,7 @@ package model;
 
 public class ActionError extends GameError{
     final int errorCode=2;
-    ActionError(String desc,Language l){
+    public ActionError(String desc,Language l){
         super(desc,l);
     }
     @Override

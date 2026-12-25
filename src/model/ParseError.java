@@ -2,7 +2,7 @@ package model;
 
 public class ParseError extends GameError{
     final int errorCode=1;
-    ParseError(String desc, Language l){
+    public ParseError(String desc, Language l){
         super(desc,l);
     }
 
